@@ -1,6 +1,7 @@
 Selenium对IE的操作
 
 Selenium用来自动对网页进行操作，有几点好处：
+
 1、不需要研究分析提交了什么返回了什么，有些网页提交返回的东西太多太复杂了，例如使用了DWR的网页，看起来简直头大；
 
 2、对一些IE Only的网页，用不了Chrome的开发者工具，很难分析提交的内容和网页的结构，IE自己带的开发者工具太不好用了。
@@ -31,6 +32,7 @@ Selenium操作IE需要下载IEDriverServer，最新版是3.14.0，可以从Selen
 
 
 根据官方文档（[https://selenium-python-zh.readthedocs.io/en/latest/index.html](https://selenium-python-zh.readthedocs.io/en/latest/index.html)），excepted_conditions有以下几种：
+
 7.14. Expected conditions Support
 
 class selenium.webdriver.support.expected_conditions.alert_is_present
