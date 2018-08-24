@@ -26,7 +26,9 @@ Selenium操作IE需要下载IEDriverServer，最新版是3.14.0，可以从Selen
 超时则退出，从头再来，因为继续的话不知道后面会有什么奇怪的结果。
 
 
-根据官方文档（[https://selenium-python-zh.readthedocs.io/en/latest/index.html](https://selenium-python-zh.readthedocs.io/en/latest/index.html)），excepted_conditions有以下几种：
+根据官方文档（[https://selenium-python-zh.readthedocs.io/en/latest/index.html](https://selenium-python-zh.readthedocs.io/en/latest/index.html)），
+excepted_conditions有以下几种：
+
 7.14. Expected conditions Support
 
 class selenium.webdriver.support.expected_conditions.alert_is_present
