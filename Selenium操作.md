@@ -1,6 +1,7 @@
 Selenium对IE的操作
 
 Selenium用来自动对网页进行操作，有几点好处：
+
 1、不需要研究分析提交了什么返回了什么，有些网页提交返回的东西太多太复杂了，例如使用了DWR的网页，看起来简直头大；
 
 2、对一些IE Only的网页，用不了Chrome的开发者工具，很难分析提交的内容和网页的结构，IE自己带的开发者工具太不好用了。
@@ -16,14 +17,16 @@ Selenium操作IE需要下载IEDriverServer，最新版是3.14.0，可以从Selen
 用Jupyter NoteBook模拟一遍操作成功后，就可以做成一段代码自动运行了，但是由于是连续运行，中间的等待需要设置一下，使用WebDriverWait结合excepted_conditions和By，可以根据按钮是否可以点击，元素是否可见，元素里的值是否包含某个字符串等条件来等待浏览器状态达到预期，再执行下一步。
 
 通常语句是这样的
-    try:
-		WebDriverWait(driver,10).until(
-			EC.element_to_be_clickable((By.ID,'xxxid'))
-		)
-	except:
-		print('time out')
-		driver.quit()
+
 超时则退出，从头再来，因为继续的话不知道后面会有什么奇怪的结果。
+
+        try:
+    		WebDriverWait(driver,10).until(
+    			EC.element_to_be_clickable((By.ID,'xxxid'))
+    		)
+    	except:
+    		print('time out')
+    		driver.quit()
 
 
 根据官方文档（[https://selenium-python-zh.readthedocs.io/en/latest/index.html](https://selenium-python-zh.readthedocs.io/en/latest/index.html)），
