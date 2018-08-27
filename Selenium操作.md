@@ -29,6 +29,8 @@ Selenium操作IE需要下载IEDriverServer，最新版是3.14.0，可以从Selen
     		driver.quit()
 
 
+注意，那个10是10秒超时，也就是即使等不到，10秒后也会time out，如果遇到一些需要很长时间才能执行完毕的操作，例如查询页面，最好把这个数字弄大一点，否则很容易就抛出异常了。
+
 根据官方文档（[https://selenium-python-zh.readthedocs.io/en/latest/index.html](https://selenium-python-zh.readthedocs.io/en/latest/index.html)），
 excepted_conditions有以下几种：
 
