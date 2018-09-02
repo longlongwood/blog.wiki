@@ -1,0 +1,1 @@
+如果是规则的xml，可以指定namespace，但是html里面怎么指定namespace的名字？貌似没有啊
