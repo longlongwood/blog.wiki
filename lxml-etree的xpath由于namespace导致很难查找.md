@@ -3,3 +3,10 @@
 empty namespace prefix is not supported in XPath
 
 然后你用nsmap属性得到的prefix就是None，这不坑爹吗？
+
+如果没办法指定，也有办法，但是写起来比较繁琐：
+
+
+    xpath('//*[local-name()="div" and @class="athm-sub-nav__car__rank"]')
+
+这样就指定了标签名为div，class为athm-sub-nav__car__rank的标签，但是真是很别扭。
