@@ -1,0 +1,2 @@
+VSCode本身支持Markdown的实时预览，不过Markdown的解析有很多种，之前用的一个Markdown编辑器居然不支持表格显示，于是换成了VSCode编辑，再装个Github Markdown Preview插件，就可以通过VSCode自带的预览，显示Github风格的内容。
+

@@ -40,6 +40,7 @@ axis=1
 df[:20]
 
 5、两列字符串连接生成新的一列
+
 df['col3'] = df['col1']+df['col2']
 即可，不过这样操作，会提示
 A value is trying to be set on a copy of a slice from a DataFrame
@@ -52,12 +53,14 @@ Stack Overflow上的回答，更新了两次，但是除了2017版本，其他�
 df_new = df.assign(col3=df['col1']+df['col2'])
 
 6、根据字符串查找，类似SQL里的LIKE查找：
+
 df[df['a'].str.contains('b')]
 相当于
 SELECT * FROM df WHERE a like '%b%'
 这个contains只是str里的一个函数，支持正则表达式，还有很多各种函数，跟string里的差不多。
 
 7、nan的处理
+
 pandas处理Excel的空值似乎有bug，出现了很多小写的“nan”，这些“nan”跟“NaN”是不一样的。
 首先要判断这个nan究竟是空值还是字符串，如果是字符串，就按照字符串来处理，如果是空值就按照空值来处理。
 例如，一个DataFrame的行索引出现了一个nan，通过df.index显示出来，发现这个nan是个‘nan’，也就是普通字符串，那么要把这一行删除，只需要像普通行那样，通过索引名引用删除即可：
