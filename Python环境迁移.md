@@ -1,0 +1,6 @@
+要把一台电脑上的Python环境迁移到另外一台电脑上，最简单粗暴的办法就是把整个安装目录复制过去，粘贴在相同的路径，马上就可以用，以Anaconda为例，直接把整个Anaconda目录复制过去就可以了。
+
+如果复制到目标电脑上的目录和源电脑目录不同的话，使用Jupyter Notebook会有问题，进入Scrips目录下运行jupyter kernelspec list，会列出jupyter使用的python核心所在目录，进去那个目录，会看到一个kernel.json文件，里面有一行是python可执行文件的路径，那个才是真正要使用的python路径，改为目标电脑要用的路径即可。
+
+要在Jupyter Notebook里查看当前使用的python路径，可以使用以下语句：
+print(sys.executable)
